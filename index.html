@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mora's 18th Birthday | Elegant Celebration</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- GSAP for animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- Age Verification Modal -->
+    <div id="age-modal" class="modal">
+        <div class="modal-content">
+            <h1>18+</h1>
+            <p>Are you at least 18 years old?</p>
+            <div class="modal-buttons">
+                <button id="btn-yes" class="btn">Yes</button>
+                <button id="btn-no" class="btn btn-outline">No</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Background Music -->
+    <audio id="bg-music" loop>
+        <source src="audio/Selamat Ulang Tahun - Jamrud  Smooth Cover by The Vinyl.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Main Content (Blurred initially) -->
+    <div class="mirror-frame">
+        <div class="mirror-glass">
+            <div class="particles" aria-hidden="true"></div>
+            <div id="main-wrapper" class="blurred">
+        
+        <!-- Navigation -->
+        <nav>
+            <div class="logo">Maura</div>
+            <div class="music-toggle" id="music-control">
+                <i class="fas fa-music"></i>
+            </div>
+            <!-- makeup tools moved to sidebar -->
+        </nav>
+
+        <!-- Hero Section -->
+        <header class="hero">
+            <div class="hero-content">
+                <h2 class="reveal-text">Fabulous at Eighteen</h2>
+                <h1 class="reveal-text">I Gusti Ayu Maura</h1>
+                <p class="reveal-text">Celebrating a journey of beauty and elegance</p>
+                <div class="scroll-indicator">
+                    <span>Scroll</span>
+                    <div class="line"></div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Birthday Wishes Section -->
+        <section class="wishes">
+            <div class="container">
+                <h2 class="section-title">Happy Birthday</h2>
+                <div class="wish-card">
+                    <p>"Happy 18th birthday, Maura! 🥳✨
+
+Jetzt bist du offiziell erwachsen (katanya sih gitu). Semoga di umur baru ini kamu nggak bingung lagi soal mau kuliah di universitas mana, dan semoga kamu nemuin jalan yang paling pas buat masa depan kamu.
+
+Ich wünsche dir, dass du alle deine Träume erreichen kannst, semoga kamu bisa ngejar semua cita-cita kamu dengan cara yang baik, tetap jadi diri kamu sendiri, dan nggak gampang nyerah.
+
+Bleib immer so wie du bist, dan jangan lupa percaya sama kemampuan kamu, karena kamu jauh lebih hebat dari yang kamu pikirin.
+
+Alles Gute zum Geburtstag! Hope your 18th year is full of happiness, peluang baru, dan banyak momen indah 💫"</p>
+                    <span class="signature">- From Bubud -</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Makeup Themed Gallery -->
+        <section class="gallery">
+            <div class="container">
+                <h2 class="section-title">The Gallery</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item"><img src="foto/mor%20(1).jpeg" alt="foto 1"></div>
+                    <div class="gallery-item"><img src="foto/mor%20(2).jpeg" alt="foto 2"></div>
+                    <div class="gallery-item"><img src="foto/mor%20(3).jpeg" alt="foto 3"></div>
+                    <div class="gallery-item"><img src="foto/mor%20(23).jpeg" alt="foto 23"></div>
+                    <div class="gallery-item"><img src="foto/mor%20(4).jpeg" alt="foto 4"></div>
+                    <div class="gallery-item"><img src="foto/mor%20(5).jpeg" alt="foto 5"></div>
+                    <div class="gallery-item"><img src="foto/mor%20(22).jpeg" alt="foto 22"></div>
+                    <div class="gallery-item"><img src="foto/mor%20(6).jpeg" alt="foto 6"></div>
+                    <div class="gallery-item"><img src="foto/mor%20(7).jpeg" alt="foto 7"></div>
+                    <div class="gallery-item"><img src="foto/mor%20(8).jpeg" alt="foto 8"></div>
+                    <div class="gallery-item"><img src="foto/mor%20(21).jpeg" alt="foto 21"></div>
+                    <div class="gallery-item"><img src="foto/mor%20(9).jpeg" alt="foto 9"></div>
+                    <div class="gallery-item"><img src="foto/mor%20(10).jpeg" alt="foto 10"></div>
+                    <div class="gallery-item"><img src="foto/mor%20(11).jpeg" alt="foto 11"></div>
+                    <div class="gallery-item"><img src="foto/mor%20(20).jpeg" alt="foto 20"></div>
+                    <div class="gallery-item"><img src="foto/mor%20(18).jpeg" alt="foto 18"></div>
+                    <div class="gallery-item"><img src="foto/mor%20(24).jpeg" alt="foto 24"></div>
+                    <div class="gallery-item"><img src="foto/mor%20(19).jpeg" alt="foto 19"></div>
+                    <div class="gallery-item"><img src="foto/mor%20(25).jpeg" alt="foto 25"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2026 Mora's 18th Birthday Celebration</p>
+        </footer>
+            </div>
+        </div>
+        <!-- Side bulb columns -->
+        <div class="bulb-column left">
+            <span class="bulb"></span>
+            <span class="bulb"></span>
+            <span class="bulb"></span>
+            <span class="bulb"></span>
+            <span class="bulb"></span>
+            <span class="bulb"></span>
+            <span class="bulb"></span>
+            <span class="bulb"></span>
+        </div>
+        <div class="bulb-column right">
+            <span class="bulb"></span>
+            <span class="bulb"></span>
+            <span class="bulb"></span>
+            <span class="bulb"></span>
+            <span class="bulb"></span>
+            <span class="bulb"></span>
+            <span class="bulb"></span>
+            <span class="bulb"></span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <!-- Lightbox for gallery images -->
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+        <button class="lightbox-close" aria-label="Close">✕</button>
+        <button class="lightbox-prev" aria-label="Previous">‹</button>
+        <img src="" alt="" class="lightbox-img">
+        <button class="lightbox-next" aria-label="Next">›</button>
+        <div class="lightbox-caption"></div>
+    </div>
+    <!-- Makeup sidebar (fixed) -->
+    <aside id="makeup-sidebar" class="makeup-sidebar right collapsed" aria-hidden="true">
+        <button id="sidebar-toggle" class="sidebar-toggle" aria-expanded="false">›</button>
+        <div class="makeup-tools" id="makeup-tools">
+            <div class="tools-row">
+                <button class="tool" data-tool="blush">Blush</button>
+                <button class="tool" data-tool="lipstick">Lipstick</button>
+                <button class="tool" data-tool="eye">Eye Brush</button>
+                <button class="tool" data-tool="eraser">Eraser</button>
+                <button class="tool" data-tool="clear">Clear All</button>
+                <input type="color" id="color-picker" value="#ff6b81" title="Pilih warna">
+            </div>
+            <div class="tools-info">Klik di dalam cermin untuk mengaplikasikan. Tekan <strong>Esc</strong> untuk batal.</div>
+        </div>
+    </aside>
+</body>
+</html>
